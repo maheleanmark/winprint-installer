@@ -1,0 +1,6 @@
+*.log
+*.tmp
+logs/
+Secrets*
+*.pfx
+*.key
